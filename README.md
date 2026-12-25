@@ -1,6 +1,6 @@
 # Student Class Diagram
 
-A simple object-oriented Python project implementing a UML Student Class Diagram with three classes: `Department`, `Course`, and `Student`.
+An object-oriented Python project for **AII003** implementing a UML Student Class Diagram (`Department`, `Course`, and `Student`), complete with a CLI demo, a Flask REST API using HTTP methods (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`), and a Tkinter desktop GUI.
 
 **Author:** Eray Okuslug (20231882) — Near East University, Department of Computer Engineering
 
