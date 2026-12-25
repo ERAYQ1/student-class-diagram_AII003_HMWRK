@@ -11,6 +11,7 @@ A simple object-oriented Python project implementing a UML Student Class Diagram
 - `student.py` – `Student` class
 - `main.py` – Example CLI usage script
 - `api.py` – Simple REST API using HTTP methods (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`)
+- `gui.py` – Desktop GUI built with Python `tkinter` for managing Students, Courses, and Departments
 - `test_api.py` – Unit tests for the REST API endpoints
 - `requirements.txt` – Python dependencies (`flask`)
 
@@ -73,7 +74,18 @@ python api.py
 
 The API runs at `http://127.0.0.1:5000`.
 
-### 3. Run the API Tests
+### 3. Run the Desktop GUI
+
+```bash
+python gui.py
+```
+
+The GUI uses Python's built-in `tkinter` library and provides three tabs:
+- **Students**: Add/delete students, update GPA, enroll in or drop courses, and inspect `get_student_info()`.
+- **Courses**: Add courses to departments and view synchronized student rosters via `get_course_info()`.
+- **Departments**: Add departments and view offered courses via `get_department_info()`.
+
+### 4. Run the API Tests
 
 ```bash
 python -m unittest test_api.py -v
